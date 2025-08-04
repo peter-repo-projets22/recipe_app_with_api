@@ -1,0 +1,32 @@
+Use Retrofit to call the MealDB API
+
+Fetch a list of meals from a category like "Seafood"
+
+Log the results
+
+add dependencies
+    implementation(libs.retrofit)
+    implementation(libs.gson.converter)
+    implementation(libs.glide)
+    implementation(libs.androidx.core.ktx)
+
+Create a Retrofit API Interface
+ Create Model Classes
+ Create Retrofit Instance
+ Make an API Call in an Activity
+
+ visual display of recipe images abd names
+
+ 1. [libraries]
+ retrofit = "com.squareup.retrofit2:retrofit:2.9.0"
+ gson-converter = "com.squareup.retrofit2:converter-gson:2.9.0"
+ glide = "com.github.bumptech.glide:glide:4.16.0"
+ glide-compiler = { module = "com.github.bumptech.glide:compiler", version = "4.16.0" }
+
+2. Reference in your build.gradle.kts
+
+In your app-level build.gradle.kts dependencies block, add:
+
+implementation(libs.retrofit)
+implementation(libs.gson.converter)
+implementation(libs.glide)
